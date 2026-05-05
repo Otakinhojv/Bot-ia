@@ -1,0 +1,1 @@
+cd /home/claude && mkdir -p roleplay-app/src roleplay-app/public && echo "done"
